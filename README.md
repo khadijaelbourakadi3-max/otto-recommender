@@ -7,7 +7,11 @@ et **commandes** (compétition Kaggle OTTO).
 - **Métrique** : score = 0.10·R_clicks + 0.30·R_carts + 0.60·R_orders (Recall@20).
 - **Méthode** : candidats = produits de la session + voisins d'une matrice de
   co-visitation construite sur ≈ 12,7 M de sessions, re-ranking par LightGBM.
+## Graphical abstract
 
+![End-to-end pipeline of the OTTO recommender system](graphical_abstract.png)
+
+*Pipeline de bout en bout : données → co-visitation → candidats → features → LightGBM → soumission → évaluation.*
 ## Résultats
 | Évaluation | Score |
 |---|---|
